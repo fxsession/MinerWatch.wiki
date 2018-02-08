@@ -1,9 +1,9 @@
-MinerWatch
-# Overview
+# MinerWatch
+## Overview
 MinerWatch makes it possible to monitor asic miners running cgminer (e.g. all Bitmain products) in a single window. You need java version 1.8 or higher to run the tool on your machine, to verify java on your computer type java.exe from the command line or use "search programs and files" option in the start-up menu in Windows, to download java follow this link : http://www.oracle.com/technetwork/java/javase/downloads/jre9-downloads-3848532.html
 
 
-# Description
+## Description
 MinerWatch displays main parameters enabling you to track the state of all devices in your subnet:
 ![](https://github.com/fxsession/MinerWatch/blob/master/overview.jpg)
 URL - IP address
@@ -17,7 +17,7 @@ How to set up Create manually the folder in your file system, extract minerwatch
 
 Use port number 4028 by default, if it doesn't work try to identify the port of your device.
 
-# Setup
+## Setup
 Once you have set up the configuration file run the program in the test mode to verify that all IP addresses are valid. Run minerwatchtest.bat from the command line and make sure that all urls are 'Active'.
 
 Log file. Log file is created in the same folder and shows all issues with your devices. It detects changes in the connection status. E.g. 2018-01-19 13:28:32 Total: active ip - 10, offline ip - 0, alive pool - 10, dead pool - 0
@@ -29,12 +29,12 @@ indicates that all your asics are up and mining.
 
 Each log record is accompanied by a summary.
 
-# Common
+## Common
 It's absolutely for free but if you think it's usefull small donations are welcome :) 
 Here are the wallets: 
-BTC : 35NWrbHU7RRcSHc67NAkQMjFP8faqqCKNT 
-BCH : 1As5HRERfLxoBrhZEKuqJTVNnWeQKzU27G 
-LTC : MRKA1if9Em8mkxKhVWEUuuQXpuukgEMtr8 
-DASH : Xby7kVF6RpTQK2g6mrrSMANu7J5je4AvvV
+* BTC : 35NWrbHU7RRcSHc67NAkQMjFP8faqqCKNT 
+* BCH : 1As5HRERfLxoBrhZEKuqJTVNnWeQKzU27G 
+* LTC : MRKA1if9Em8mkxKhVWEUuuQXpuukgEMtr8 
+* DASH : Xby7kVF6RpTQK2g6mrrSMANu7J5je4AvvV
 
 You can reach me in telegram: @hesaid
