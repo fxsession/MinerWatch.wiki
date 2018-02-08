@@ -31,7 +31,7 @@ indicates that all your asics are up and mining.
 Each log record is accompanied by a summary.
 
 ## Common
-It's absolutely for free but if you think it's usefull small donations are welcome :) 
+It's absolutely for free but if you think it's usefull a small donation is always welcome :) 
 Here are the wallets: 
 * BTC : 35NWrbHU7RRcSHc67NAkQMjFP8faqqCKNT 
 * BCH : 1As5HRERfLxoBrhZEKuqJTVNnWeQKzU27G 
