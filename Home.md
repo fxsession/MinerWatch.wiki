@@ -17,7 +17,7 @@ _Dead_ - your device isn't mining, one of the possible reasons - your pool is de
 6. Elapased - the period of time (hours:minutes:seconds) the miners has been working after the last reboot. (G)MH/S (RT) - hash rate taken over the last 5 secs. (G)MH/S (AVG) - avreage hash rate. Chip temp. in Celsius on each of your hash plates. Note that different miners have different amount of hash plates.
  
 ## Setup
-Download zip file from  [here](https://github.com/fxsession/MinerWatch). Create manually the folder in your file system, extract minerwatch.zip into the folder. Find minerwattch.config and add IP address(es) in the following format [{ip:xxx.xxx.xxx.xxx,port:xxxx}]. Each ip address should be surrounded by brackets and separated from each other with comma. E.g. : [{ip:192.168.0.0,port:4028}, {ip:192.168.0.1,port:4028}, {ip:192.168.0.2,port:4028}]
+Download zip file from  [here](https://github.com/fxsession/MinerWatch). Create manually the folder in your file system, extract minerwatch.zip into the folder. Find minerwatch.config and add IP address(es) in the following format [{ip:xxx.xxx.xxx.xxx,port:xxxx}]. Each ip address should be surrounded by brackets and separated from each other with comma. E.g. : [{ip:192.168.0.0,port:4028}, {ip:192.168.0.1,port:4028}, {ip:192.168.0.2,port:4028}]
 
 Use port number 4028 by default, if it doesn't work try to identify the port of your device. Once you have set up the configuration file run the program in the test mode to verify that all IP addresses are valid. Run minerwatchtest.bat from the command line and make sure that all urls are 'Active'.
 
