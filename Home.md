@@ -9,9 +9,9 @@ MinerWatch displays main parameters enabling you to track the state of all devic
 1. URL - IP address
 2. Type - device type (e.g. Antminer S9)
 3. Status - miner current status, may take several values:
-3.1.  Alive - a device can be reached(you ping it) and connected to pool 
-3.2.  Offline - a device can't be reached(you don't ping it). Re-configure your network and make sure that you can ping miner from your PC. See below how to verify all your devices. 
-3.3.  Dead - your device isn't mining, one of the possible reasons - your pool is dead.
+_Alive_ - a device can be reached(you ping it) and connected to pool 
+_Offline_ - a device can't be reached(you don't ping it). Re-configure your network and make sure that you can ping miner from your PC. See below how to verify all your devices. 
+_Dead_ - your device isn't mining, one of the possible reasons - your pool is dead.
 4. Pool - shows your mining pool
 5. User - your username that you used to setup your miner
 6. Elapased - the period of time (hours:minutes:seconds) the miners has been working after the last reboot. (G)MH/S (RT) - hash rate taken over the last 5 secs. (G)MH/S (AVG) - avreage hash rate. Chip temp. in Celsius on each of your hash plates. Note that different miners have different amount of hash plates.
