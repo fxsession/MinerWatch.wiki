@@ -13,12 +13,11 @@ Status - miner current status, may take several values:
 Pool - shows your mining pool
 User - your username that you used to setup your miner
 Elapased - the period of time (hours:minutes:seconds) the miners has been working after the last reboot. (G)MH/S (RT) - hash rate taken over the last 5 secs. (G)MH/S (AVG) - avreage hash rate. Chip temp. in Celsius on each of your hash plates. Note that different miners have different amount of hash plates.
-How to set up Create manually the folder in your file system, extract minerwatch.zip into the folder. Find minerwattch.config. Add IP address(es) in the following format [{ip:xxx.xxx.xxx.xxx,port:xxxx}]. Each ip address should be surrounded by brackets and separated from each other with comma. E.g. : [{ip:192.168.0.0,port:4028}, {ip:192.168.0.1,port:4028}, {ip:192.168.0.2,port:4028}]
-
-Use port number 4028 by default, if it doesn't work try to identify the port of your device.
-
+ 
 ## Setup
-Once you have set up the configuration file run the program in the test mode to verify that all IP addresses are valid. Run minerwatchtest.bat from the command line and make sure that all urls are 'Active'.
+Download zip file from  [here](https://github.com/fxsession/MinerWatch). Create manually the folder in your file system, extract minerwatch.zip into the folder. Find minerwattch.config and add IP address(es) in the following format [{ip:xxx.xxx.xxx.xxx,port:xxxx}]. Each ip address should be surrounded by brackets and separated from each other with comma. E.g. : [{ip:192.168.0.0,port:4028}, {ip:192.168.0.1,port:4028}, {ip:192.168.0.2,port:4028}]
+
+Use port number 4028 by default, if it doesn't work try to identify the port of your device. Once you have set up the configuration file run the program in the test mode to verify that all IP addresses are valid. Run minerwatchtest.bat from the command line and make sure that all urls are 'Active'.
 
 Log file. Log file is created in the same folder and shows all issues with your devices. It detects changes in the connection status. E.g. 2018-01-19 13:28:32 Total: active ip - 10, offline ip - 0, alive pool - 10, dead pool - 0
 indicates that all your asics are up and mining.
