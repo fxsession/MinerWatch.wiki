@@ -5,7 +5,7 @@ MinerWatch makes it possible to monitor asic miners running cgminer (e.g. all Bi
 
 # Description
 MinerWatch displays main parameters enabling you to track the state of all devices in your subnet:
-
+![](https://github.com/fxsession/MinerWatch/blob/master/overview.jpg)
 URL - IP address
 Type - device type (e.g. Antminer S9)
 Status - miner current status, may take several values:
@@ -29,7 +29,12 @@ indicates that all your asics are up and mining.
 
 Each log record is accompanied by a summary.
 
+# Common
+It's absolutely for free but if you think it's usefull small donations are welcome :) 
+Here are the wallets: 
+BTC : 35NWrbHU7RRcSHc67NAkQMjFP8faqqCKNT 
+BCH : 1As5HRERfLxoBrhZEKuqJTVNnWeQKzU27G 
+LTC : MRKA1if9Em8mkxKhVWEUuuQXpuukgEMtr8 
+DASH : Xby7kVF6RpTQK2g6mrrSMANu7J5je4AvvV
 
-It's absolutely for free but if you think it's usefull small donations are welcome :) here are wallets: BTC : 35NWrbHU7RRcSHc67NAkQMjFP8faqqCKNT BCH : 1As5HRERfLxoBrhZEKuqJTVNnWeQKzU27G LTC : MRKA1if9Em8mkxKhVWEUuuQXpuukgEMtr8 DASH : Xby7kVF6RpTQK2g6mrrSMANu7J5je4AvvV
-
-telegram ID: @hesaid.
+You can reach me in telegram: @hesaid
